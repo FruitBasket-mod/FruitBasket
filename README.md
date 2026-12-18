@@ -12,7 +12,7 @@ Install, update and remove apps and payloads from the phone. Works on a jailbrok
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64 (PC)** | [FruitBasket-Setup-x64.exe](../../releases) | Run installer → launch FruitBasket |
+| **Windows x64 (PC)** | [FruitBasket-Setup-x64.7z](../../releases) | Run installer → launch FruitBasket |
 | **Linux x64** | [FruitBasket-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 
 On PC, install FruitBasket with the Windows installer before starting the PC version of GTA VI. On PS5, send the payload before starting the game.
